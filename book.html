@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact &amp; Consultation | Cavada Custom Homes</title>
+  <meta name="description" content="Schedule a free consultation with Cavada Custom Homes. Tell us about your custom home, renovation, addition, or backyard project across Central Texas.">
+  <link rel="icon" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="book">
+
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="brand" aria-label="Cavada Custom Homes home">
+        <img src="assets/logo.png" alt="Cavada Custom Homes">
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html" data-nav="home">Home</a></li>
+        <li><a href="services.html" data-nav="services">Services</a></li>
+        <li><a href="about.html" data-nav="about">About</a></li>
+        <li><a href="gallery.html" data-nav="gallery">Gallery</a></li>
+        <li><a href="book.html" class="nav-cta" data-nav="book">Contact</a></li>
+      </ul>
+      <button class="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+  <div class="nav-panel">
+    <a href="index.html" data-nav="home">Home</a>
+    <a href="services.html" data-nav="services">Services</a>
+    <a href="about.html" data-nav="about">About</a>
+    <a href="gallery.html" data-nav="gallery">Gallery</a>
+    <a href="book.html" class="panel-cta">Contact Us</a>
+  </div>
+  <div class="nav-backdrop"></div>
+
+  <!-- HERO -->
+  <header class="hero hero--page" style="background-image: url('assets/hero-book.jpg');">
+    <div class="container">
+      <div class="hero-content">
+        <span class="eyebrow">Let's Connect</span>
+        <h1>Let's Build Your Dream</h1>
+        <p>Ready to start building or begin a renovation? Tell us about your project and we'll be in touch to schedule your free consultation.</p>
+      </div>
+    </div>
+  </header>
+
+  <!-- BOOK -->
+  <section class="section">
+    <div class="container">
+      <div class="book-grid">
+        <div class="form-shell frame--tab">
+          <span class="eyebrow">Request a Consultation</span>
+          <h2 class="section-title" style="font-size:clamp(1.7rem,3vw,2.3rem);">Tell us about your project</h2>
+          <p style="color:var(--ink-soft);margin-bottom:26px;">Fill out the form below and we'll get back to you to talk through your vision, timeline, and budget.</p>
+          <form class="book-form" action="https://formspree.io/f/YOUR_FORMSPREE_ENDPOINT_HERE" method="POST">
+            <input type="hidden" name="_next" value="thank-you.html">
+            <input type="hidden" name="_subject" value="New Consultation Request from Cavada Custom Homes Website">
+            <div class="field">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" required>
+              <span class="err-msg">Please enter your name.</span>
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" required>
+              <span class="err-msg">Please enter a valid email.</span>
+            </div>
+            <div class="field">
+              <label for="phone">Phone</label>
+              <input type="tel" id="phone" name="phone">
+            </div>
+            <div class="field">
+              <label for="project">Project Type</label>
+              <select id="project" name="project">
+                <option value="Custom Home">Custom Home</option>
+                <option value="Renovation">Renovation</option>
+                <option value="Home Addition">Home Addition</option>
+                <option value="Majestic Backyard">Majestic Backyard</option>
+                <option value="Not Sure Yet">Not Sure Yet</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="city">City / Area</label>
+              <input type="text" id="city" name="city" placeholder="e.g. Austin, Marble Falls, Spicewood">
+            </div>
+            <div class="field">
+              <label for="message">Project Details</label>
+              <textarea id="message" name="message" required placeholder="Tell us what you have in mind..."></textarea>
+              <span class="err-msg">Please share a few details about your project.</span>
+            </div>
+            <button type="submit" class="btn btn--primary" style="width:100%;">Send My Request</button>
+          </form>
+        </div>
+
+        <aside class="contact-card">
+          <h3>Get in touch</h3>
+          <div class="contact-row">
+            <div class="label">Call or Text</div>
+            <a href="tel:5126307122">512-630-7122</a>
+          </div>
+          <div class="contact-row">
+            <div class="label">Service Area</div>
+            <p>Austin and the Central Texas Hill Country, including the Highland Lakes</p>
+          </div>
+          <div class="contact-row">
+            <div class="label">Consultations</div>
+            <p>Free design and estimate on every project</p>
+          </div>
+          <div class="contact-row">
+            <div class="label">What We Build</div>
+            <p>Custom Homes, Renovations, Home Additions, Majestic Backyards</p>
+          </div>
+          <div style="margin-top:30px;">
+            <a href="tel:5126307122" class="btn btn--light" style="width:100%;">Call Now</a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="assets/logo.png" alt="Cavada Custom Homes">
+        <p>Custom homes, renovations, additions, and majestic backyards built across Austin and the Central Texas Hill Country.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="book.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services.html#custom-homes">Custom Homes</a></li>
+          <li><a href="services.html#renovations">Renovations</a></li>
+          <li><a href="services.html#additions">Home Additions</a></li>
+          <li><a href="services.html#backyards">Majestic Backyards</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Get In Touch</h4>
+        <ul>
+          <li><a href="tel:5126307122">512-630-7122</a></li>
+          <li><p>Austin &amp; Central Texas</p></li>
+          <li><a href="book.html">Request a Consultation</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Cavada Custom Homes. All rights reserved.</p>
+      <p class="footer-bottom-links">Built by <a href="https://otm-designs.com">OTM Web Design</a></p>
+    </div>
+  </footer>
+
+  <a href="tel:5126307122" class="call-bar">Call or Text: 512-630-7122</a>
+
+  <script src="script.js"></script>
+</body>
+</html>
